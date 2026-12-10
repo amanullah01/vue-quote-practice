@@ -40,6 +40,16 @@
   ],
   "overrides": {
     "fsevents": "^1.2.13",
-    "tar": "^8.1.7"
+    "tar": "^8.1.7",
+    "cross-spawn": "^8.0.0",
+    "websocket-driver": "^0.8.3",
+    "webpack-dev-middleware": "^8.7.4",
+    "node-forge": "^1.4.4",
+    "decode-uri-component": "^0.5.1",
+    "body-parser": "^2.4.0",
+    "brace-expansion": "^5.1.4",
+    "path-to-regexp": "^9.0.1",
+    "ws": "^8.23.2",
+    "semver": "^7.8.6"
   }
 }
