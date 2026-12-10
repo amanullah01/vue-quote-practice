@@ -37,5 +37,9 @@
   "browserslist": [
     "> 1%",
     "last 2 versions"
-  ]
+  ],
+  "overrides": {
+    "fsevents": "^1.2.13",
+    "tar": "^8.1.7"
+  }
 }
